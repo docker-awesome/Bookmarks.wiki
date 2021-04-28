@@ -1,0 +1,2 @@
+- [Chrome Developers - Documentation](https://developer.chrome.com/docs/)
+- [Chrome DevTools - Chrome Developers](https://developer.chrome.com/docs/devtools/)
