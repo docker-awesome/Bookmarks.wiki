@@ -1,0 +1,5 @@
+- [TypeScript-可缩放的JavaScript](https://www.typescriptlang.org/index.html)
+- [TypeScript中文网 · TypeScript——JavaScript的超集](https://www.tslang.cn/docs/home.html)
+- [TypeScript: Handbook - Compiler Options](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
+- [TypeScript 入门教程](https://ts.xcatliu.com/)
+- [TypeScript: Typed JavaScript at Any Scale.](https://www.typescriptlang.org/)
