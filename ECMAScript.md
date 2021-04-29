@@ -1,0 +1,4 @@
+- [Ecma Standards - list](https://www.ecma-international.org/publications/standards/Standard.htm)
+- [tc39/ecma262: Status, process, and documents for ECMA-262](https://github.com/tc39/ecma262#ecmascript)
+- [ECMAScript 6 入门 - ECMAScript 6入门](http://es6.ruanyifeng.com/)
+- [ESLint - Pluggable JavaScript linter](https://eslint.org/)
