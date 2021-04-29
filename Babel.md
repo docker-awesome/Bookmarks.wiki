@@ -1,0 +1,1 @@
+- [@babel/plugin-transform-strict-mode · Babel](https://babeljs.io/docs/en/babel-plugin-transform-strict-mode)
