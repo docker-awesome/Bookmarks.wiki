@@ -1,0 +1,8 @@
+- [Fake Rest API](https://fakerestapi.azurewebsites.net/)
+- [HTTPS:JSONPlaceholder - Fake online REST API for developers](https://jsonplaceholder.typicode.com/)
+- [HTTP:JSONPlaceholder - Free Fake REST API](http://jsonplaceholder.typicode.com/)
+- [My JSON Server - Fake online REST server for teams](https://my-json-server.typicode.com/)
+- [https://www.fastmock.site/#/](https://www.fastmock.site/#/)
+- [JSONPlaceholder - Fake online REST API for developers](http://jsonplaceholder.typicode.com/)
+- [fakeJSON: Mock HTTP server + test data for rapid development](https://fakejson.com/)
+- [https://fastmock.site/#/](https://fastmock.site/#/)
