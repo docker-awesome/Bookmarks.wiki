@@ -14,3 +14,6 @@ Bookmarks
 - [GitLab](https://github.com/docker-awesome/Bookmarks/wiki/GitLab)
 - [JavaScript](https://github.com/docker-awesome/Bookmarks/wiki/JavaScript)
 - [Layout](https://github.com/docker-awesome/Bookmarks/wiki/Layout)
+- [Jenkins](https://github.com/docker-awesome/Bookmarks/wiki/Jenkins)
+- [LayaBox](https://github.com/docker-awesome/Bookmarks/wiki/LayaBox)
+- [Library](https://github.com/docker-awesome/Bookmarks/wiki/Library)
